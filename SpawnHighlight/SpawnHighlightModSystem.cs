@@ -106,7 +106,7 @@ namespace SpawnHighlight
                     var lightLevel = api.World.BlockAccessor.GetLightLevel(blockPosition, EnumLightLevelType.OnlyBlockLight);
 
                     positions.Add(blockPosition);
-                    colors.Add(lightLevel > 6 ? config.SafeColor : config.SpawnableColor);
+                    colors.Add(lightLevel > 7 ? config.SafeColor : config.SpawnableColor);
                 });
 
             ShowHighlights(positions, colors);
